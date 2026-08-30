@@ -1,0 +1,129 @@
+idea_model:
+  version: "0.1-draft"
+  name: "Voting Topics: Forkable Civic Decision Guides"
+  thesis: >
+    A trustworthy civic guide is a reproducible, inspectable, human-owned view
+    over explicit priorities, decision rules, evidence, uncertainty, and judgment.
+    It is not merely a polished recommendation.
+
+  pressures:
+    - AI lowers the cost of producing persuasive recommendations.
+    - Political labels and slogans compress multidimensional priorities.
+    - Election rules and available choices vary by decision context.
+    - Evidence is incomplete, disputed, time-sensitive, and costly to review.
+    - Social trust can make a guide useful without making it universally authoritative.
+
+  actors:
+    guide_author:
+      responsibilities:
+        - declare personal priorities
+        - review evidence and uncertainty
+        - accept responsibility for the final guide
+    peer:
+      responsibilities:
+        - inspect provenance and reasoning
+        - fork rather than mutate another person's guide
+    source_publisher:
+      responsibilities:
+        - publish decision rules or supporting evidence
+    optional_assistant:
+      responsibilities:
+        - propose bounded work
+        - remain distinguishable from human acceptance
+
+  information_layers:
+    priority_model:
+      contains:
+        - concrete desired outcomes
+        - personal importance
+    decision_context:
+      contains:
+        - contests or questions
+        - available choices
+        - applicable decision methods
+        - authoritative sources
+    evidence_map:
+      contains:
+        - material priority-choice relationships
+        - reasons and sources
+        - uncertainty
+        - provenance and review state
+    derived_guide:
+      contains:
+        - reproducible draft
+        - explanation of influential inputs
+        - translation into the applicable decision method
+    human_judgment_and_lineage:
+      contains:
+        - confirmation or explicit override
+        - authorship
+        - immutable publication identity
+        - parent and descendant relationships
+
+  mechanism:
+    - declare priorities
+    - adopt and inspect a decision context
+    - select materially relevant relationships
+    - assess choices with evidence or explicit uncertainty
+    - derive and inspect a draft
+    - confirm or explicitly override
+    - publish an immutable guide
+    - let a peer inspect, fork, change, regenerate, and reshare
+
+  invariants:
+    - Desired outcomes are distinct from solutions and choices.
+    - Unknown, missing, neutral, and evidenced conflict are distinct states.
+    - Substantive claims expose reason, evidence, provenance, and review state.
+    - Identical accepted inputs yield identical derived results.
+    - Applicable decision rules constrain the usable output.
+    - Assistant-proposed work never silently becomes accepted human work.
+    - Final judgment remains inspectable and human-owned.
+    - Shared guides are independently forkable rather than centrally mutable.
+    - Changed inputs expose downstream invalidation or changed conclusions.
+
+  open_challenges:
+    - expressiveness versus authoring effort
+    - useful incompleteness versus false certainty
+    - reusable priorities versus context-specific evidence
+    - deterministic derivation versus legitimate discretion
+    - social trust versus group consensus
+    - AI assistance versus hidden authority
+    - portability versus sensitive-preference privacy
+    - historical rendering identity versus expiring access
+
+  non_goals:
+    - endorse political choices
+    - determine political truth
+    - infer preferences from surveillance
+    - define a canonical election database or group profile
+    - mandate a scoring formula, interface, architecture, or AI provider
+    - require publication of implementation source or private methods
+
+  evidence_paths:
+    priority_to_guide:
+      path:
+        - declared priority
+        - material relationship
+        - reviewed evidence or explicit uncertainty
+        - reproducible derivation
+        - human decision
+    peer_change:
+      path:
+        - parent publication
+        - declared changed input
+        - exposed downstream difference
+        - independent descendant publication
+    assistant_contribution:
+      path:
+        - bounded request
+        - attributed proposal
+        - human review
+        - explicit acceptance or rejection
+
+  decision_criteria:
+    faithful_rendering:
+      - preserves typed information layers
+      - preserves uncertainty and provenance
+      - makes derivation and human judgment distinguishable
+      - supports inspection and independent forks
+      - does not present automation or polish as authority

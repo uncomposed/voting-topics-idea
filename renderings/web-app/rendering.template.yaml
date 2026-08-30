@@ -1,0 +1,18 @@
+irap_version: "0.1"
+rendering:
+  id: REPLACE_WITH_PERMANENT_RENDERING_URL
+  title: "Voting Topics web application"
+  description: >
+    A web product interpretation of Voting Topics. The linked immutable manifest
+    recursively identifies the exact public files observed for this deployment.
+  artifact:
+    uri: REPLACE_WITH_IMMUTABLE_DEPLOYMENT_MANIFEST_URL
+    digest: sha256:REPLACE_WITH_MANIFEST_SHA256
+  renders:
+    idea_id: https://ideas.proximitytoprogress.com/ideas/voting-topics
+    git:
+      repository: https://github.com/uncomposed/voting-topics-idea.git
+      object_format: sha1
+      commit: REPLACE_WITH_FULL_IDEA_COMMIT
+  creator:
+    id: https://github.com/uncomposed

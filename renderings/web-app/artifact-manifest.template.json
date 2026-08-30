@@ -1,0 +1,32 @@
+{
+  "status": "DRAFT_TEMPLATE_NOT_AN_ARTIFACT",
+  "manifest_version": "1",
+  "product": {
+    "name": "Voting Topics",
+    "platform": "web",
+    "entry_url": "https://votingtopics.proximitytoprogress.com/"
+  },
+  "renders": {
+    "idea_id": "https://ideas.proximitytoprogress.com/ideas/voting-topics",
+    "idea_repository": "https://github.com/uncomposed/voting-topics-idea.git",
+    "idea_object_format": "sha1",
+    "idea_commit": "REPLACE_WITH_FULL_IDEA_COMMIT"
+  },
+  "deployment": {
+    "release_id": "REPLACE_WITH_PUBLIC_OR_OPAQUE_RELEASE_ID",
+    "captured_at": "REPLACE_WITH_RFC3339_TIMESTAMP",
+    "files": [
+      {
+        "uri": "https://votingtopics.proximitytoprogress.com/",
+        "media_type": "text/html",
+        "bytes": 0,
+        "digest": "sha256:REPLACE_WITH_64_LOWERCASE_HEX"
+      }
+    ]
+  },
+  "fidelity": {
+    "claim": "faithful_rendering",
+    "notes": "REPLACE_WITH_A_SHORT_PUBLIC_DESCRIPTION_OF_WHAT_THIS_DEPLOYMENT_EXPLORES",
+    "evidence": []
+  }
+}

@@ -1,0 +1,19 @@
+spec_version: "0.1"
+claims:
+  faithful_rendering:
+    definition: >
+      The rendering materially preserves this exact idea state's typed information
+      layers, human responsibility, uncertainty, provenance, reproducibility, and
+      independent-fork model without silently substituting a different idea.
+    does_not_mean:
+      - The verifier endorses the idea or any political conclusion.
+      - The verifier believes every claim or source presented by the rendering.
+      - The rendering is complete, defect-free, or the only valid implementation.
+      - The rendering uses the same interface, algorithm, data format, or technology as another rendering.
+      - The verifier is independent of the rendering's author.
+    recognition:
+      eligible_verifiers:
+        ids:
+          - https://github.com/uncomposed
+      rule:
+        type: any_one_pass
