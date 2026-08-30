@@ -2,7 +2,7 @@ publication_version: "1"
 
 idea:
   slug: voting-topics
-  summary: >
+  summary: >-
     An inspectable, reusable way to translate personal civic priorities,
     evidence, uncertainty, and actual decision rules into human-owned guides
     that peers can independently fork and regenerate.
