@@ -1,0 +1,16 @@
+publication_version: "1"
+
+idea:
+  slug: voting-topics
+  summary: >
+    An inspectable, reusable way to translate personal civic priorities,
+    evidence, uncertainty, and actual decision rules into human-owned guides
+    that peers can independently fork and regenerate.
+  specification_path: MODEL.yaml
+  state:
+    repository: https://github.com/uncomposed/voting-topics-idea.git
+    object_format: sha1
+    commit: "ce2a1923a515ee36e2c2e7852b169495bb015f00"
+
+renderings:
+  - path: renderings/idea-explorer-v0.1.yaml

@@ -1,0 +1,19 @@
+irap_version: "0.1"
+rendering:
+  id: https://proximitytoprogress.com/ideas/voting-topics/renderings/explorer-b9de64b
+  title: Voting Topics Idea Explorer
+  description: >
+    A human-facing projection of the canonical model that traces its five
+    information layers, guide lifecycle, fork pathway, assistant boundary,
+    invariants, open challenges, and non-goals.
+  artifact:
+    uri: https://proximitytoprogress.com/ideas/voting-topics/releases/b9de64bfbc5ccdaed7898e44db9323edfe28f473/rendering-manifest.json
+    digest: sha256:dda66928966fa3305f112845aed48113b6272109e925943909c8d320fc05fc20
+  renders:
+    idea_id: https://ideas.proximitytoprogress.com/ideas/voting-topics
+    git:
+      repository: https://github.com/uncomposed/voting-topics-idea.git
+      object_format: sha1
+      commit: ce2a1923a515ee36e2c2e7852b169495bb015f00
+  creator:
+    id: https://github.com/uncomposed
